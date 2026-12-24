@@ -28,7 +28,7 @@ jobs:
         with:
           apiKey: ${{ secrets.MANIFEST_API_KEY }}
           bomFilePath: "./bom.json"
-          sbom-version: ""
-          sbom-name: testing-php-name
+          sbomVersion: ""
+          sbomName: testing-php-name
           sbom-output: cyclonedx-json
  
